@@ -1,0 +1,724 @@
+[
+    {
+      "number": 1,
+      "question": "Which of the following is the brain of the computer?",
+      "options": {
+        "A": "Monitor",
+        "B": "Keyboard",
+        "C": "Central Processing Unit (CPU)",
+        "D": "Hard Drive"
+      },
+      "answer": "C",
+      "explanation": "The CPU processes all instructions and is known as the \"brain\" of the computer."
+    },
+    {
+      "number": 2,
+      "question": "What is the full meaning of ‘HTML’?",
+      "options": {
+        "A": "HyperText Management Language",
+        "B": "HyperText Marking Language",
+        "C": "HighText Machine Language",
+        "D": "HyperText Markup Language"
+      },
+      "answer": "D",
+      "explanation": "HTML stands for HyperText Markup Language, used for creating web pages."
+    },
+    {
+      "number": 3,
+      "question": "Which of the following stores data permanently?",
+      "options": {
+        "A": "RAM",
+        "B": "ROM",
+        "C": "Hard Disk",
+        "D": "Cache"
+      },
+      "answer": "C",
+      "explanation": "The Hard Disk provides long-term storage for files and software."
+    },
+    {
+      "number": 4,
+      "question": "Which generation of computers used vacuum tubes?",
+      "options": {
+        "A": "First",
+        "B": "Second",
+        "C": "Third",
+        "D": "Fourth"
+      },
+      "answer": "A",
+      "explanation": "The first generation (1940–1956) used vacuum tubes for circuitry."
+    },
+    {
+      "number": 5,
+      "question": "What is an algorithm?",
+      "options": {
+        "A": "A high-level programming language",
+        "B": "A software application",
+        "C": "A set of instructions to solve a problem",
+        "D": "A type of computer virus"
+      },
+      "answer": "C",
+      "explanation": "An algorithm is a finite set of well-defined steps to solve a specific problem."
+    },
+    {
+      "number": 6,
+      "question": "Which of these is NOT a type of computer memory?",
+      "options": {
+        "A": "RAM",
+        "B": "ROM",
+        "C": "HDMI",
+        "D": "Cache"
+      },
+      "answer": "C",
+      "explanation": "HDMI is a video interface, not a memory type."
+    },
+    {
+      "number": 7,
+      "question": "Which key combination is used to paste copied content in Windows?",
+      "options": {
+        "A": "Ctrl + X",
+        "B": "Ctrl + V",
+        "C": "Ctrl + P",
+        "D": "Ctrl + C"
+      },
+      "answer": "B",
+      "explanation": "Ctrl + V is the shortcut for paste."
+    },
+    {
+      "number": 8,
+      "question": "What does ‘bit’ stand for?",
+      "options": {
+        "A": "Binary information terminal",
+        "B": "Binary digit",
+        "C": "Byte information technology",
+        "D": "Bitrate transfer"
+      },
+      "answer": "B",
+      "explanation": "Bit stands for Binary Digit, the smallest unit of data in computing."
+    },
+    {
+      "number": 9,
+      "question": "Which of the following is an input device?",
+      "options": {
+        "A": "Printer",
+        "B": "Monitor",
+        "C": "Mouse",
+        "D": "Speaker"
+      },
+      "answer": "C",
+      "explanation": "A mouse is used to send input to the computer."
+    },
+    {
+      "number": 10,
+      "question": "Who is known as the father of the computer?",
+      "options": {
+        "A": "Alan Turing",
+        "B": "Charles Babbage",
+        "C": "Bill Gates",
+        "D": "Tim Berners-Lee"
+      },
+      "answer": "B",
+      "explanation": "Charles Babbage designed the first mechanical computer, the Analytical Engine."
+    },
+    
+    {
+      "number": 11,
+      "question": "Which of the following is used to protect computers from viruses?",
+      "options": {
+        "A": "Antivirus Software",
+        "B": "Compiler",
+        "C": "Browser",
+        "D": "Word Processor"
+      },
+      "answer": "A",
+      "explanation": "Antivirus software detects and removes malicious programs."
+    },
+    {
+      "number": 12,
+      "question": "The process of starting a computer is called?",
+      "options": {
+        "A": "Uploading",
+        "B": "Booting",
+        "C": "Downloading",
+        "D": "Installing"
+      },
+      "answer": "B",
+      "explanation": "Booting is the process of loading the operating system when the computer starts."
+    },
+    {
+      "number": 13,
+      "question": "A kilobyte (KB) is equal to:",
+      "options": {
+        "A": "1000 bytes",
+        "B": "1024 bytes",
+        "C": "100 bytes",
+        "D": "2048 bytes"
+      },
+      "answer": "B",
+      "explanation": "1 KB = 1024 bytes in binary-based systems."
+    },
+    {
+      "number": 14,
+      "question": "What is the main function of an operating system?",
+      "options": {
+        "A": "Translate programming languages",
+        "B": "Control hardware and manage software",
+        "C": "Send emails",
+        "D": "Manage databases"
+      },
+      "answer": "B",
+      "explanation": "The OS coordinates hardware and software resources."
+    },
+    {
+      "number": 15,
+      "question": "What is software?",
+      "options": {
+        "A": "The physical parts of a computer",
+        "B": "A type of input device",
+        "C": "Programs and instructions for computers",
+        "D": "Storage devices"
+      },
+      "answer": "C",
+      "explanation": "Software includes all the instructions and programs used to operate computers."
+    },
+    {
+      "number": 16,
+      "question": "Which of the following is NOT a web browser?",
+      "options": {
+        "A": "Mozilla Firefox",
+        "B": "Google Chrome",
+        "C": "Microsoft Excel",
+        "D": "Safari"
+      },
+      "answer": "C",
+      "explanation": "Microsoft Excel is a spreadsheet application, not a browser."
+    },
+    {
+      "number": 17,
+      "question": "Which component is used to connect your computer to the internet?",
+      "options": {
+        "A": "USB Drive",
+        "B": "Router",
+        "C": "Monitor",
+        "D": "Printer"
+      },
+      "answer": "B",
+      "explanation": "A router allows devices to access the internet."
+    },
+    {
+      "number": 18,
+      "question": "What does 'CPU' stand for?",
+      "options": {
+        "A": "Central Programming Unit",
+        "B": "Central Processing Unit",
+        "C": "Computer Processing Utility",
+        "D": "Core Programming Unit"
+      },
+      "answer": "B",
+      "explanation": "CPU stands for Central Processing Unit."
+    },
+    {
+      "number": 19,
+      "question": "Which of the following is an example of system software?",
+      "options": {
+        "A": "MS Word",
+        "B": "Chrome",
+        "C": "Windows 11",
+        "D": "VLC Player"
+      },
+      "answer": "C",
+      "explanation": "Windows 11 is an operating system, a type of system software."
+    },
+    {
+      "number": 20,
+      "question": "What is the purpose of a compiler?",
+      "options": {
+        "A": "Execute hardware functions",
+        "B": "Convert high-level code to machine code",
+        "C": "Browse the internet",
+        "D": "Clean the hard disk"
+      },
+      "answer": "B",
+      "explanation": "A compiler translates source code into machine language."
+    },
+    {
+      "number": 21,
+      "question": "Which of these is not a programming language?",
+      "options": {
+        "A": "Python",
+        "B": "Java",
+        "C": "Excel",
+        "D": "C++"
+      },
+      "answer": "C",
+      "explanation": "Excel is a spreadsheet tool, not a programming language."
+    },
+    {
+      "number": 22,
+      "question": "What is a byte composed of?",
+      "options": {
+        "A": "4 bits",
+        "B": "8 bits",
+        "C": "2 bits",
+        "D": "10 bits"
+      },
+      "answer": "B",
+      "explanation": "1 byte = 8 bits."
+    },
+    {
+      "number": 23,
+      "question": "The physical parts of a computer are called:",
+      "options": {
+        "A": "Software",
+        "B": "Hardware",
+        "C": "Malware",
+        "D": "Shareware"
+      },
+      "answer": "B",
+      "explanation": "Hardware refers to tangible computer components."
+    },
+    {
+      "number": 24,
+      "question": "What does GUI stand for?",
+      "options": {
+        "A": "Graphical User Interface",
+        "B": "General Utility Interface",
+        "C": "Graphical Universal Input",
+        "D": "Guide User Interaction"
+      },
+      "answer": "A",
+      "explanation": "GUI enables users to interact with the system visually."
+    },
+    {
+      "number": 25,
+      "question": "Which of the following is NOT an example of an operating system?",
+      "options": {
+        "A": "Android",
+        "B": "Linux",
+        "C": "Windows",
+        "D": "Google Docs"
+      },
+      "answer": "D",
+      "explanation": "Google Docs is a web-based application, not an OS."
+    },
+    {
+      "number": 26,
+      "question": "A computer virus is:",
+      "options": {
+        "A": "A hardware device",
+        "B": "A computer game",
+        "C": "A malicious program",
+        "D": "A system software"
+      },
+      "answer": "C",
+      "explanation": "A virus is harmful software designed to damage systems."
+    },
+    {
+      "number": 27,
+      "question": "Which unit holds the most data?",
+      "options": {
+        "A": "Megabyte",
+        "B": "Kilobyte",
+        "C": "Terabyte",
+        "D": "Gigabyte"
+      },
+      "answer": "C",
+      "explanation": "1 TB = 1024 GB > 1 GB > 1 MB > 1 KB."
+    },
+    {
+      "number": 28,
+      "question": "What does URL stand for?",
+      "options": {
+        "A": "Uniform Resource Locator",
+        "B": "Unified Remote Link",
+        "C": "Universal Router Location",
+        "D": "User Required Login"
+      },
+      "answer": "A",
+      "explanation": "URL is the address of a web page on the internet."
+    },
+    {
+      "number": 29,
+      "question": "Which computer part displays visual output?",
+      "options": {
+        "A": "CPU",
+        "B": "RAM",
+        "C": "Monitor",
+        "D": "Mouse"
+      },
+      "answer": "C",
+      "explanation": "The monitor shows visual content to the user."
+    },
+    {
+      "number": 30,
+      "question": "Which key is used to delete characters to the right of the cursor?",
+      "options": {
+        "A": "Backspace",
+        "B": "Insert",
+        "C": "Delete",
+        "D": "Ctrl"
+      },
+      "answer": "C",
+      "explanation": "The Delete key removes characters to the right."
+    },
+    
+    {
+      "number": 31,
+      "question": "Which of the following is not an operating system?",
+      "options": {
+        "A": "Windows",
+        "B": "Linux",
+        "C": "MacOS",
+        "D": "Microsoft Office"
+      },
+      "answer": "D",
+      "explanation": "Microsoft Office is an application suite, not an operating system."
+    },
+    {
+      "number": 32,
+      "question": "Which of the following is used to uniquely identify a computer on a network?",
+      "options": {
+        "A": "SSID",
+        "B": "IP Address",
+        "C": "RAM Size",
+        "D": "CPU Speed"
+      },
+      "answer": "B",
+      "explanation": "An IP Address uniquely identifies devices on a network."
+    },
+    {
+      "number": 33,
+      "question": "Which device protects the computer from power surges?",
+      "options": {
+        "A": "Router",
+        "B": "Surge Protector",
+        "C": "Scanner",
+        "D": "Keyboard"
+      },
+      "answer": "B",
+      "explanation": "A surge protector prevents damage caused by electrical spikes."
+    },
+    {
+      "number": 34,
+      "question": "What is phishing?",
+      "options": {
+        "A": "Unauthorized network repair",
+        "B": "A technique to trick users into revealing personal information",
+        "C": "A type of hardware upgrade",
+        "D": "A way of backing up files"
+      },
+      "answer": "B",
+      "explanation": "Phishing uses fake messages to steal user data like passwords or banking details."
+    },
+    {
+      "number": 35,
+      "question": "Which of the following represents one billion bytes?",
+      "options": {
+        "A": "Kilobyte",
+        "B": "Megabyte",
+        "C": "Gigabyte",
+        "D": "Terabyte"
+      },
+      "answer": "C",
+      "explanation": "A gigabyte equals approximately one billion bytes."
+    },
+    {
+      "number": 36,
+      "question": "What is the primary purpose of an antivirus?",
+      "options": {
+        "A": "To edit documents",
+        "B": "To detect and remove malware",
+        "C": "To manage internet speed",
+        "D": "To install hardware drivers"
+      },
+      "answer": "B",
+      "explanation": "Antivirus software protects the system by removing malicious programs."
+    },
+    {
+      "number": 37,
+      "question": "Which part of the computer displays visual output?",
+      "options": {
+        "A": "Mouse",
+        "B": "Printer",
+        "C": "Monitor",
+        "D": "Speaker"
+      },
+      "answer": "C",
+      "explanation": "The monitor displays the graphical output from the computer."
+    },
+    {
+      "number": 38,
+      "question": "Which of the following is a type of software?",
+      "options": {
+        "A": "CPU",
+        "B": "RAM",
+        "C": "Spreadsheet",
+        "D": "Monitor"
+      },
+      "answer": "C",
+      "explanation": "Spreadsheets like Excel are application software."
+    },
+    {
+      "number": 39,
+      "question": "What does USB stand for?",
+      "options": {
+        "A": "Universal System Bus",
+        "B": "United Service Band",
+        "C": "Universal Serial Bus",
+        "D": "Unified Signal Box"
+      },
+      "answer": "C",
+      "explanation": "USB is a standard for connecting peripherals to computers."
+    },
+    {
+      "number": 40,
+      "question": "Which of the following is an example of cloud storage?",
+      "options": {
+        "A": "Google Drive",
+        "B": "Flash Drive",
+        "C": "External Hard Disk",
+        "D": "DVD"
+      },
+      "answer": "A",
+      "explanation": "Google Drive stores files online using cloud technology."
+    },
+    {
+      "number": 41,
+      "question": "Which of the following is a web browser?",
+      "options": {
+        "A": "Chrome",
+        "B": "Instagram",
+        "C": "WhatsApp",
+        "D": "Bluetooth"
+      },
+      "answer": "A",
+      "explanation": "Chrome is a software application used to access the internet."
+    },
+    {
+      "number": 42,
+      "question": "What does CPU stand for?",
+      "options": {
+        "A": "Central Processing Unit",
+        "B": "Computer Power Utility",
+        "C": "Central Programming Unit",
+        "D": "Central Peripheral Unit"
+      },
+      "answer": "A",
+      "explanation": "The CPU processes instructions in the computer."
+    },
+    {
+      "number": 43,
+      "question": "What is the function of RAM?",
+      "options": {
+        "A": "Long-term data storage",
+        "B": "Temporary storage for data in use",
+        "C": "Powering the computer",
+        "D": "Displaying images"
+      },
+      "answer": "B",
+      "explanation": "RAM stores data temporarily while the computer is running."
+    },
+    {
+      "number": 44,
+      "question": "Which is an example of an input device?",
+      "options": {
+        "A": "Projector",
+        "B": "Scanner",
+        "C": "Plotter",
+        "D": "Monitor"
+      },
+      "answer": "B",
+      "explanation": "A scanner inputs images or documents into the computer."
+    },
+    {
+      "number": 45,
+      "question": "What type of computer is used for weather forecasting?",
+      "options": {
+        "A": "Desktop",
+        "B": "Supercomputer",
+        "C": "Microcomputer",
+        "D": "Laptop"
+      },
+      "answer": "B",
+      "explanation": "Supercomputers can process huge amounts of data quickly."
+    },
+    {
+      "number": 46,
+      "question": "Which of the following is a strong password?",
+      "options": {
+        "A": "123456",
+        "B": "password",
+        "C": "Admin123",
+        "D": "G7!kP9@w2"
+      },
+      "answer": "D",
+      "explanation": "Strong passwords contain mixed characters and symbols."
+    },
+    {
+      "number": 47,
+      "question": "Which of the following is an example of system software?",
+      "options": {
+        "A": "Windows 11",
+        "B": "Word Processor",
+        "C": "Calculator App",
+        "D": "Photo Editor"
+      },
+      "answer": "A",
+      "explanation": "System software controls hardware and application execution."
+    },
+    {
+      "number": 48,
+      "question": "What is a firewall?",
+      "options": {
+        "A": "A type of monitor",
+        "B": "A security system that filters network traffic",
+        "C": "A video editing tool",
+        "D": "A type of computer virus"
+      },
+      "answer": "B",
+      "explanation": "A firewall protects networks from unauthorized access."
+    },
+    {
+      "number": 49,
+      "question": "Which device is used to output hard copies?",
+      "options": {
+        "A": "Mouse",
+        "B": "Printer",
+        "C": "Keyboard",
+        "D": "Camera"
+      },
+      "answer": "B",
+      "explanation": "Printers produce physical copies of documents."
+    },
+    {
+      "number": 50,
+      "question": "What is the shortcut for 'Select All'?",
+      "options": {
+        "A": "Ctrl + V",
+        "B": "Ctrl + A",
+        "C": "Ctrl + X",
+        "D": "Ctrl + Z"
+      },
+      "answer": "B",
+      "explanation": "Ctrl + A selects all items in a document or folder."
+    },
+    {
+      "number": 51,
+      "question": "Which of these is the fastest data transfer port?",
+      "options": {
+        "A": "USB 2.0",
+        "B": "USB 3.0",
+        "C": "VGA",
+        "D": "HDMI"
+      },
+      "answer": "B",
+      "explanation": "USB 3.0 provides faster transfer speeds than USB 2.0."
+    },
+    {
+      "number": 52,
+      "question": "What does LAN stand for?",
+      "options": {
+        "A": "Large Area Network",
+        "B": "Local Area Network",
+        "C": "Linked Access Node",
+        "D": "Logical Application Network"
+      },
+      "answer": "B",
+      "explanation": "LAN connects devices within a small geographic area."
+    },
+    {
+      "number": 53,
+      "question": "Which protocol is used for sending emails?",
+      "options": {
+        "A": "HTTP",
+        "B": "POP3",
+        "C": "SMTP",
+        "D": "FTP"
+      },
+      "answer": "C",
+      "explanation": "SMTP is used for sending outgoing emails."
+    },
+    {
+      "number": 54,
+      "question": "Which device converts digital signals to analog?",
+      "options": {
+        "A": "Router",
+        "B": "Speakers",
+        "C": "Modem",
+        "D": "Scanner"
+      },
+      "answer": "C",
+      "explanation": "A modem modulates and demodulates signals for communication."
+    },
+    {
+      "number": 55,
+      "question": "Which of the following is not a programming language?",
+      "options": {
+        "A": "Python",
+        "B": "Java",
+        "C": "HTML",
+        "D": "C++"
+      },
+      "answer": "C",
+      "explanation": "HTML is a markup language, not a programming language."
+    },
+    {
+      "number": 56,
+      "question": "What does GUI stand for?",
+      "options": {
+        "A": "General User Interface",
+        "B": "Graphical User Interface",
+        "C": "Global User Interaction",
+        "D": "Graphical Unit Integration"
+      },
+      "answer": "B",
+      "explanation": "GUI uses icons and graphics to interact with the system."
+    },
+    {
+      "number": 57,
+      "question": "Which of the following is an online communication tool?",
+      "options": {
+        "A": "Excel",
+        "B": "Zoom",
+        "C": "Notepad",
+        "D": "Calculator"
+      },
+      "answer": "B",
+      "explanation": "Zoom allows users to communicate via video conferencing."
+    },
+    {
+      "number": 58,
+      "question": "Which of the following storage devices has no moving parts?",
+      "options": {
+        "A": "SSD",
+        "B": "HDD",
+        "C": "CD-ROM",
+        "D": "Floppy Disk"
+      },
+      "answer": "A",
+      "explanation": "Solid State Drives store data electronically without moving parts."
+    },
+    {
+      "number": 59,
+      "question": "What does BIOS stand for?",
+      "options": {
+        "A": "Basic Input Output System",
+        "B": "Binary Integrated Operating Setup",
+        "C": "Basic Internal Operating System",
+        "D": "Binary Input Output Storage"
+      },
+      "answer": "A",
+      "explanation": "BIOS controls system startup and hardware initialization."
+    },
+    {
+      "number": 60,
+      "question": "Which of the following is used to fix errors in software?",
+      "options": {
+        "A": "Patch",
+        "B": "Virus",
+        "C": "Backup",
+        "D": "Plugin"
+      },
+      "answer": "A",
+      "explanation": "A patch updates software to fix bugs or security issues."
+    }
+  ]
